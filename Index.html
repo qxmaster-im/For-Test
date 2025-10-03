@@ -1,0 +1,49 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>I Am Hear Developer</title>
+  <style>
+    /* Reset and full-height layout */
+    html,body{height:100%;margin:0}
+    body{
+      display:flex;
+      align-items:center; /* vertical center */
+      justify-content:center; /* horizontal center */
+      background: linear-gradient(135deg,#0f172a 0%, #1e293b 100%);
+      color: #fff;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }.card{
+  text-align:center;
+  padding:3rem 2.5rem;
+  border-radius:16px;
+  background: rgba(255,255,255,0.03);
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  backdrop-filter: blur(6px);
+  max-width:95vw;
+}
+
+h1{
+  margin:0 0 0.5rem 0;
+  font-size:clamp(1.6rem, 4vw, 3rem);
+  letter-spacing:0.6px;
+}
+
+p{margin:0;font-size:0.95rem;opacity:0.8}
+
+/* small flourish */
+.dot{display:inline-block;width:10px;height:10px;background:#06b6d4;border-radius:50%;margin-left:10px;vertical-align:middle}
+
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <h1>I Am Hear Developer <span class="dot" aria-hidden="true"></span></h1>
+    <p>Simple centered page — ready to use.</p>
+  </div>
+</body>
+</html>
